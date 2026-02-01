@@ -5,7 +5,7 @@
 ----------
 
 ## 🚀 Live Demo
-**Check out the live app here:** [PASTE_YOUR_GITHUB_PAGES_LINK_HERE]
+**Check out the live app here:** [https://jhansi-1123.github.io/CyberOs_Stopwatch/]
 
 ----------
 
@@ -38,14 +38,6 @@ The project utilizes the **Orbitron** Google Font for a sci-fi feel. The interfa
 
 -----------
 
-## 📂 Project Structure
-
-```bash
-├── index.html   # HTML5 Semantic structure & Navigation
-├── style.css    # Neon CSS effects, Animations, and Theme Shards
-└── script.js    # Logic for Matrix effect, Voice AI, and Timers
-
-
 ## 🛠 Tech Stack
 HTML5: Structure and Canvas API.
 
@@ -66,3 +58,4 @@ Use the Top-Left Shards to change the system's color theme.
 
 ** 👨‍💻 Developed by **
 [Dasari Jhansi]
+
